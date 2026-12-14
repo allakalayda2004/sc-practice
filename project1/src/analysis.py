@@ -95,7 +95,6 @@ def average_rating_by_genre(
         if ratings
     }
 
-
 def yearly_statistics(
     rows: list[dict[str, str]],
 ) -> dict[int, dict[str, float | int]]:
@@ -129,7 +128,6 @@ def count_films_by_genre(
         for row in rows
     )
 
-
 def format_number(value: float) -> str:
     """Форматирует число с пробелами между разрядами."""
     return f"{value:,.0f}".replace(",", " ")
@@ -137,7 +135,6 @@ def format_number(value: float) -> str:
 
 def format_millions(value: float) -> str:
     return f"{value / 1_000_000:.2f}".replace(".", ",")
-
 
 def make_report(rows: list[dict[str, str]]) -> str:
     lines = [
@@ -284,7 +281,6 @@ def create_charts():
     ax.set_ylabel("выручкой")
     fig.savefig("charts/scatter_plot.png", dpi=160, bbox_inches="tight")
     plt.close()
-
 
 def main() -> None:
     csv_path = get_source_path()
