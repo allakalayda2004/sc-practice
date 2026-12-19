@@ -1,7 +1,7 @@
 Использован IMDB Movies Dataset с kaggle
 Ссылка: https://www.kaggle.com/datasets/harshitshankhdhar/imdb-dataset-of-top-1000-movies-and-tv-shows
 
-Вопрос: как менялась выруча от проката по годам и в зависимости от жанра?
+Вопрос: как менялась выручка от проката по годам и в зависимости от жанра?
 
 Для запуска используйте [analysis.py](src/analysis.py)
 
